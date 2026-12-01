@@ -1,0 +1,9 @@
+project: savantenvs/mavlink-router
+target: fuzz_ulog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ulog/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ulog
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,8 @@
+# build context pruning for mayhem/Dockerfile (keeps .git and the mavlink submodule)
+mayhem/build/
+build/
+*.o
+*.a
+.DS_Store
+*.swp
+*~
